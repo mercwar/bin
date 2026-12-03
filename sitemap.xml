@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://github.com/mercwar/bin/blob/main/gateway.html</loc>
+  </url>
+  <url>
     <loc>https://github.com/mercwar/bin/blob/main/robot_directives.fl</loc>
   </url>
   <url>
@@ -38,6 +41,9 @@
   </url>
   <url>
     <loc>https://github.com/mercwar/bin/blob/main/RobotValidator.java</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/bin/blob/main/index.html</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/bin/blob/main/sitemap.xml</loc>
